@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Marca Circadia: sol com metade em gradiente âmbar (como o favicon) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="34dp"
+    android:height="34dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <path
+        android:fillColor="#0A0D18"
+        android:pathData="M16,2 a14,14 0 1,0 0,28 a14,14 0 1,0 0,-28" />
+    <path
+        android:fillColor="#FFB057"
+        android:pathData="M16,2 a14,14 0 0,1 0,28 z" />
+    <path
+        android:strokeColor="#FFB057"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M16,2 a14,14 0 1,0 0,28 a14,14 0 1,0 0,-28" />
+</vector>

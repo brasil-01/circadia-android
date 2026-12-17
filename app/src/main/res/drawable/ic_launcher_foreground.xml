@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Foreground do ícone adaptativo: sol Circadia (metade âmbar) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- círculo base escuro -->
+    <path
+        android:fillColor="#0A0D18"
+        android:pathData="M54,26 a28,28 0 1,0 0,56 a28,28 0 1,0 0,-56" />
+    <!-- metade direita em gradiente âmbar -->
+    <path
+        android:fillColor="#FFB057"
+        android:pathData="M54,26 a28,28 0 0,1 0,56 z" />
+    <!-- contorno âmbar -->
+    <path
+        android:strokeColor="#FFB057"
+        android:strokeWidth="4"
+        android:fillColor="#00000000"
+        android:pathData="M54,26 a28,28 0 1,0 0,56 a28,28 0 1,0 0,-56" />
+    <!-- ponteiro do relógio biológico -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M54,54 L54,36" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+</vector>

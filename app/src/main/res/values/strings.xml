@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Circadia</string>
+    <string name="tagline">Saúde visual em ritmo com o sol</string>
+
+    <string name="live_label">AO VIVO · SEU RELÓGIO BIOLÓGICO</string>
+    <string name="protect_value">%1$d%% de proteção contra a luz azul</string>
+    <string name="kelvin_value">%1$d K</string>
+
+    <string name="master_title">Filtro circadiano</string>
+    <string name="master_sub">Cor e iluminação da tela seguindo o sol</string>
+
+    <string name="intensity_title">Intensidade do filtro</string>
+
+    <string name="auto_bright_title">Brilho automático</string>
+    <string name="auto_bright_sub">Ajusta o brilho junto com a curva de luz</string>
+    <string name="perm_bright">Permitir ajuste de brilho</string>
+
+    <string name="manual_title">Modo manual</string>
+    <string name="manual_sub">Fixa uma temperatura de cor constante</string>
+    <string name="manual_kelvin">Temperatura de cor</string>
+
+    <string name="sun_title">Seguir o sol da minha cidade</string>
+    <string name="sun_sub">A curva ancora no nascer e pôr do sol reais</string>
+    <string name="dawn_at">Amanhecer %1$s</string>
+    <string name="dusk_at">Pôr do sol %1$s</string>
+    <string name="adjust_dawn">Ajustar amanhecer +30 min</string>
+    <string name="adjust_dusk">Ajustar pôr +30 min</string>
+
+    <string name="perm_title">Permissões</string>
+    <string name="perm_sub">O Circadia precisa de acesso à sobreposição de telas para aplicar o filtro sobre outros apps, e de notificações para mostrar o status.</string>
+    <string name="perm_overlay">Permitir sobrepor a tela</string>
+    <string name="perm_notif">Permitir notificações</string>
+
+    <string name="status_off">Filtro desligado</string>
+    <string name="status_on">Ativo · %1$d K</string>
+    <string name="status_need_perm">Precisa de permissão</string>
+
+    <string name="notif_channel">Filtro Circadia</string>
+    <string name="notif_channel_desc">Mantém o filtro circadiano ativo em segundo plano</string>
+    <string name="notif_title">Circadia</string>
+    <string name="notif_body">Filtro ativo · %1$d K · %2$s</string>
+    <string name="notif_paused">Filtro pausado</string>
+    <string name="notif_pause">Pausar</string>
+
+    <string name="footer">Circadia · protótipo Android v1.0.0 — seu ritmo, sua luz.</string>
+</resources>

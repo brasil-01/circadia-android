@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Circadia" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/amber</item>
+        <item name="colorOnPrimary">#1A1206</item>
+        <item name="colorSecondary">@color/sky</item>
+        <item name="colorOnSecondary">#06121A</item>
+        <item name="android:colorBackground">@color/bg</item>
+        <item name="colorSurface">@color/card</item>
+        <item name="colorOnSurface">@color/text</item>
+        <item name="colorSurfaceVariant">@color/cardStrong</item>
+        <item name="colorOnSurfaceVariant">@color/muted</item>
+        <item name="colorOutline">@color/line</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="bottomSheetStyle">@style/Widget.Circadia.BottomSheet</item>
+    </style>
+
+    <style name="Widget.Circadia.BottomSheet" parent="Widget.Material3.BottomSheet.Modal">
+        <item name="backgroundTint">@color/cardStrong</item>
+    </style>
+
+    <!-- Slider escuro com trilho âmbar -->
+    <style name="Widget.Circadia.Slider" parent="Widget.Material3.Slider">
+        <item name="trackColorActive">@color/amber</item>
+        <item name="trackColorInactive">@color/line</item>
+        <item name="thumbColor">@color/amber</item>
+        <item name="haloColor">@color/amber</item>
+    </style>
+</resources>

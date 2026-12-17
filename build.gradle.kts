@@ -4,8 +4,12 @@ plugins {
     id("org.jetbrains.kotlin.android") version "2.0.21" apply false
 }
 
-// Intermediários em FS local (evita I/O lento do volume remoto em CI/sandbox)
-allprojects {
-    layout.buildDirectory = file("/var/tmp/circadia-build/${project.name}")
+// Override opcional de diretório de build (usado só em ambientes com FS lento):
+//   ./gradlew assembleDebug -PcircadiaBuildDir=/var/tmp/circadia-build
+val customBuildDir: String? = providers.gradleProperty("circadiaBuildDir").orNull
+if (customBuildDir != null) {
+    allprojects {
+        layout.buildDirectory = file("$customBuildDir/${project.name}")
+    }
 }
 
